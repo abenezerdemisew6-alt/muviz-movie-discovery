@@ -1,0 +1,9 @@
+#content-wrapper{
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+}
+.poster{
+    width: 100px;
+    height: auto;
+}

@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#header{
+    background-color: rgb(40,40,40);
+    color: white;
+    padding: 10px 5px;
+    width: 100vw;
+}
+#logo_menu{
+display: flex;
+justify-content: space-between;
+}
+#input_form{
+    width: 100vw;
+    display: flex;
+    flex-shrink: 1;
+    min-width: 210px;
+}
+#input_form input{
+    width: 100%;
+}
